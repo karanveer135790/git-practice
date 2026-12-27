@@ -1,1 +1,1 @@
-console.log('Login with phone');
+console.log('Login with email and phone');
